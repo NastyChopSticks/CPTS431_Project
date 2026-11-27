@@ -1,0 +1,13 @@
+test_case, vulnerability, cwe, input_source, sensitive_operation, potential_impact, mitigation
+TC01, SQL Injection, CWE-89, username and password, cursor.execute(), authentication bypass, parameterized SQL queries
+TC02, shell command injection, CWE-78, input(), subprocess.run(), arbitrary command execution, shell elimination and input validation
+TC03, Hardcoded credentials, CWE-798, Hardcoded password, psycopg2.connect(), unauthorized database access, external credential access
+TC04, Weak cryptographic hashing, CWE-328, file contents, hashlib.md5(), compromised file integrity verification, use SHA-256
+TC05, Unsafe deserialization, CWE-502, untrusted serializaed file contents, pickle.load(), arbitrary code execution, use JSON instead of pickle
+TC06, Cryptographically weak PRNG, CWE-338, psuedorandom number generator, random.choice(), token predicition resulting in unauthorized account access, cryptographically secure PRNG
+TC07, improper certificate validation, CWE-295, remote HTTPS server and its TLS certificate, requests.get(), man-in-the-middle attacks, enable TLS certificate verification
+TC08, unsafe YAML deserialization, CWE-502, untrusted YAML configuration file contents, yaml.load(), arbitrary code execution, use yaml.safe_load()
+TC09, dynamic code execution, CWE-95, user-provided string via input(), eval(), arbitrary code execution, use ast.literal_eval() instead of eval()
+TC10, path travesal, CWE-22, user-provided filename via input(), path.read_text(), unauthorized access and sensitive information disclosure, resolve file paths and enforce directory containment
+TC11, insecure temporary file creation, CWE-377, generated temporary filename, tempfile.mktemp(), unauthroized file modification data disclosure unintended file overwriting, use tempfile.NamedTemporaryFIle() for secure file creation
+TC12, XML external entity injection, CWE-611, untrusted XML file contents, etree.parse(), sensitive file disclosure SSRF and denial of service, disable external entity resolution

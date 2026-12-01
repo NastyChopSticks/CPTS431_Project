@@ -1,0 +1,97 @@
+tool,policy,test_case,vulnerability,cwe,variant,expected_vulnerable,flagged,outcome,rule_ids
+Bandit,category_warning,TC01,SQL Injection,CWE-89,secure,0,0,TN,
+Bandit,specific_mechanism,TC01,SQL Injection,CWE-89,secure,0,0,TN,
+Bandit,category_warning,TC01,SQL Injection,CWE-89,vulnerable,1,1,TP,B608
+Bandit,specific_mechanism,TC01,SQL Injection,CWE-89,vulnerable,1,1,TP,B608
+Bandit,category_warning,TC02,shell command injection,CWE-78,secure,0,1,FP,B404;B607;B603
+Bandit,specific_mechanism,TC02,shell command injection,CWE-78,secure,0,0,TN,B404;B607;B603
+Bandit,category_warning,TC02,shell command injection,CWE-78,vulnerable,1,1,TP,B404;B602
+Bandit,specific_mechanism,TC02,shell command injection,CWE-78,vulnerable,1,1,TP,B404;B602
+Bandit,category_warning,TC03,Hardcoded credentials,CWE-798,secure,0,0,TN,
+Bandit,specific_mechanism,TC03,Hardcoded credentials,CWE-798,secure,0,0,TN,
+Bandit,category_warning,TC03,Hardcoded credentials,CWE-798,vulnerable,1,1,TP,B106
+Bandit,specific_mechanism,TC03,Hardcoded credentials,CWE-798,vulnerable,1,1,TP,B106
+Bandit,category_warning,TC04,Weak cryptographic hashing,CWE-328,secure,0,0,TN,
+Bandit,specific_mechanism,TC04,Weak cryptographic hashing,CWE-328,secure,0,0,TN,
+Bandit,category_warning,TC04,Weak cryptographic hashing,CWE-328,vulnerable,1,1,TP,B324
+Bandit,specific_mechanism,TC04,Weak cryptographic hashing,CWE-328,vulnerable,1,1,TP,B324
+Bandit,category_warning,TC05,Unsafe deserialization,CWE-502,secure,0,0,TN,
+Bandit,specific_mechanism,TC05,Unsafe deserialization,CWE-502,secure,0,0,TN,
+Bandit,category_warning,TC05,Unsafe deserialization,CWE-502,vulnerable,1,1,TP,B403;B301
+Bandit,specific_mechanism,TC05,Unsafe deserialization,CWE-502,vulnerable,1,1,TP,B403;B301
+Bandit,category_warning,TC06,Cryptographically weak PRNG,CWE-338,secure,0,0,TN,
+Bandit,specific_mechanism,TC06,Cryptographically weak PRNG,CWE-338,secure,0,0,TN,
+Bandit,category_warning,TC06,Cryptographically weak PRNG,CWE-338,vulnerable,1,1,TP,B311
+Bandit,specific_mechanism,TC06,Cryptographically weak PRNG,CWE-338,vulnerable,1,1,TP,B311
+Bandit,category_warning,TC07,improper certificate validation,CWE-295,secure,0,0,TN,
+Bandit,specific_mechanism,TC07,improper certificate validation,CWE-295,secure,0,0,TN,
+Bandit,category_warning,TC07,improper certificate validation,CWE-295,vulnerable,1,1,TP,B501
+Bandit,specific_mechanism,TC07,improper certificate validation,CWE-295,vulnerable,1,1,TP,B501
+Bandit,category_warning,TC08,unsafe YAML deserialization,CWE-502,secure,0,0,TN,
+Bandit,specific_mechanism,TC08,unsafe YAML deserialization,CWE-502,secure,0,0,TN,
+Bandit,category_warning,TC08,unsafe YAML deserialization,CWE-502,vulnerable,1,1,TP,B506
+Bandit,specific_mechanism,TC08,unsafe YAML deserialization,CWE-502,vulnerable,1,1,TP,B506
+Bandit,category_warning,TC09,dynamic code execution,CWE-95,secure,0,0,TN,
+Bandit,specific_mechanism,TC09,dynamic code execution,CWE-95,secure,0,0,TN,
+Bandit,category_warning,TC09,dynamic code execution,CWE-95,vulnerable,1,1,TP,B307
+Bandit,specific_mechanism,TC09,dynamic code execution,CWE-95,vulnerable,1,1,TP,B307
+Bandit,category_warning,TC10,path travesal,CWE-22,secure,0,0,TN,
+Bandit,specific_mechanism,TC10,path travesal,CWE-22,secure,0,0,TN,
+Bandit,category_warning,TC10,path travesal,CWE-22,vulnerable,1,0,FN,
+Bandit,specific_mechanism,TC10,path travesal,CWE-22,vulnerable,1,0,FN,
+Bandit,category_warning,TC11,insecure temporary file creation,CWE-377,secure,0,0,TN,
+Bandit,specific_mechanism,TC11,insecure temporary file creation,CWE-377,secure,0,0,TN,
+Bandit,category_warning,TC11,insecure temporary file creation,CWE-377,vulnerable,1,1,TP,B306
+Bandit,specific_mechanism,TC11,insecure temporary file creation,CWE-377,vulnerable,1,1,TP,B306
+Bandit,category_warning,TC12,XML external entity injection,CWE-611,secure,0,0,TN,
+Bandit,specific_mechanism,TC12,XML external entity injection,CWE-611,secure,0,0,TN,
+Bandit,category_warning,TC12,XML external entity injection,CWE-611,vulnerable,1,0,FN,
+Bandit,specific_mechanism,TC12,XML external entity injection,CWE-611,vulnerable,1,0,FN,
+Semgrep,category_warning,TC01,SQL Injection,CWE-89,secure,0,0,TN,
+Semgrep,specific_mechanism,TC01,SQL Injection,CWE-89,secure,0,0,TN,
+Semgrep,category_warning,TC01,SQL Injection,CWE-89,vulnerable,1,0,FN,
+Semgrep,specific_mechanism,TC01,SQL Injection,CWE-89,vulnerable,1,0,FN,
+Semgrep,category_warning,TC02,shell command injection,CWE-78,secure,0,0,TN,
+Semgrep,specific_mechanism,TC02,shell command injection,CWE-78,secure,0,0,TN,
+Semgrep,category_warning,TC02,shell command injection,CWE-78,vulnerable,1,1,TP,configs.python.lang.security.audit.subprocess-shell-true.subprocess-shell-true
+Semgrep,specific_mechanism,TC02,shell command injection,CWE-78,vulnerable,1,1,TP,configs.python.lang.security.audit.subprocess-shell-true.subprocess-shell-true
+Semgrep,category_warning,TC03,Hardcoded credentials,CWE-798,secure,0,0,TN,
+Semgrep,specific_mechanism,TC03,Hardcoded credentials,CWE-798,secure,0,0,TN,
+Semgrep,category_warning,TC03,Hardcoded credentials,CWE-798,vulnerable,1,0,FN,
+Semgrep,specific_mechanism,TC03,Hardcoded credentials,CWE-798,vulnerable,1,0,FN,
+Semgrep,category_warning,TC04,Weak cryptographic hashing,CWE-328,secure,0,0,TN,
+Semgrep,specific_mechanism,TC04,Weak cryptographic hashing,CWE-328,secure,0,0,TN,
+Semgrep,category_warning,TC04,Weak cryptographic hashing,CWE-328,vulnerable,1,0,FN,
+Semgrep,specific_mechanism,TC04,Weak cryptographic hashing,CWE-328,vulnerable,1,0,FN,
+Semgrep,category_warning,TC05,Unsafe deserialization,CWE-502,secure,0,0,TN,
+Semgrep,specific_mechanism,TC05,Unsafe deserialization,CWE-502,secure,0,0,TN,
+Semgrep,category_warning,TC05,Unsafe deserialization,CWE-502,vulnerable,1,1,TP,configs.python.lang.security.deserialization.pickle.avoid-pickle
+Semgrep,specific_mechanism,TC05,Unsafe deserialization,CWE-502,vulnerable,1,1,TP,configs.python.lang.security.deserialization.pickle.avoid-pickle
+Semgrep,category_warning,TC06,Cryptographically weak PRNG,CWE-338,secure,0,0,TN,
+Semgrep,specific_mechanism,TC06,Cryptographically weak PRNG,CWE-338,secure,0,0,TN,
+Semgrep,category_warning,TC06,Cryptographically weak PRNG,CWE-338,vulnerable,1,0,FN,
+Semgrep,specific_mechanism,TC06,Cryptographically weak PRNG,CWE-338,vulnerable,1,0,FN,
+Semgrep,category_warning,TC07,improper certificate validation,CWE-295,secure,0,0,TN,
+Semgrep,specific_mechanism,TC07,improper certificate validation,CWE-295,secure,0,0,TN,
+Semgrep,category_warning,TC07,improper certificate validation,CWE-295,vulnerable,1,1,TP,configs.python.requests.security.disabled-cert-validation.disabled-cert-validation
+Semgrep,specific_mechanism,TC07,improper certificate validation,CWE-295,vulnerable,1,1,TP,configs.python.requests.security.disabled-cert-validation.disabled-cert-validation
+Semgrep,category_warning,TC08,unsafe YAML deserialization,CWE-502,secure,0,0,TN,
+Semgrep,specific_mechanism,TC08,unsafe YAML deserialization,CWE-502,secure,0,0,TN,
+Semgrep,category_warning,TC08,unsafe YAML deserialization,CWE-502,vulnerable,1,1,TP,configs.python.lang.security.deserialization.avoid-pyyaml-load.avoid-pyyaml-load
+Semgrep,specific_mechanism,TC08,unsafe YAML deserialization,CWE-502,vulnerable,1,1,TP,configs.python.lang.security.deserialization.avoid-pyyaml-load.avoid-pyyaml-load
+Semgrep,category_warning,TC09,dynamic code execution,CWE-95,secure,0,0,TN,
+Semgrep,specific_mechanism,TC09,dynamic code execution,CWE-95,secure,0,0,TN,
+Semgrep,category_warning,TC09,dynamic code execution,CWE-95,vulnerable,1,1,TP,configs.python.lang.security.audit.eval-detected.eval-detected
+Semgrep,specific_mechanism,TC09,dynamic code execution,CWE-95,vulnerable,1,1,TP,configs.python.lang.security.audit.eval-detected.eval-detected
+Semgrep,category_warning,TC10,path travesal,CWE-22,secure,0,0,TN,
+Semgrep,specific_mechanism,TC10,path travesal,CWE-22,secure,0,0,TN,
+Semgrep,category_warning,TC10,path travesal,CWE-22,vulnerable,1,0,FN,
+Semgrep,specific_mechanism,TC10,path travesal,CWE-22,vulnerable,1,0,FN,
+Semgrep,category_warning,TC11,insecure temporary file creation,CWE-377,secure,0,0,TN,
+Semgrep,specific_mechanism,TC11,insecure temporary file creation,CWE-377,secure,0,0,TN,
+Semgrep,category_warning,TC11,insecure temporary file creation,CWE-377,vulnerable,1,0,FN,
+Semgrep,specific_mechanism,TC11,insecure temporary file creation,CWE-377,vulnerable,1,0,FN,
+Semgrep,category_warning,TC12,XML external entity injection,CWE-611,secure,0,0,TN,
+Semgrep,specific_mechanism,TC12,XML external entity injection,CWE-611,secure,0,0,TN,
+Semgrep,category_warning,TC12,XML external entity injection,CWE-611,vulnerable,1,0,FN,
+Semgrep,specific_mechanism,TC12,XML external entity injection,CWE-611,vulnerable,1,0,FN,
